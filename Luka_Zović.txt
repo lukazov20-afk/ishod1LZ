@@ -1,0 +1,16 @@
+cd backend
+npm install express body-parser
+node index.js
+HTTP metoda: GET
+status: 304
+verzija protokola: HTTP/1.1 304 Not Modified
+veličina: 0,2 kB
+URL: file:///C:/Users/Korisnik/Desktop/PZI_provjera_1/backend/public/index.html
+Uncaught TypeError: Cannot set properties of null (setting 'innerHTML')
+    at ispis (index.html:12:47)
+    at HTMLDivElement.onmouseover (index.html:27:41)
+Greška se dešava u ovoj liniji:  document.getElementById('doc').innerHTML="Ispis";
+git add
+git commit -m
+pull
+push
